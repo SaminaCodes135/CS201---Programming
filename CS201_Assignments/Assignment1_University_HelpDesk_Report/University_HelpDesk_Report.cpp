@@ -6,7 +6,7 @@ int main()
 {
     // Step 1: Store the student's information directly in the program.
     // No input is taken from the user, as required by the assignment.
-    const long long studentID = BC260218531;
+    const long long studentID = 123456789; // Sample ID for public repository
     const string studentName = "Samina Zahoor";
 
     cout << "==============================================" << endl;
@@ -14,7 +14,7 @@ int main()
     cout << "==============================================" << endl;
 
     cout << "Student Name: " << studentName << endl;
-    cout << "VU Student ID: " << studentID << endl;
+    cout << "VU Student ID: BCXXXXXXXXX" << endl;
 
     // Step 2: Extract the required digits using division and modulus.
     // The ID has 9 digits. Division moves the required digit to the

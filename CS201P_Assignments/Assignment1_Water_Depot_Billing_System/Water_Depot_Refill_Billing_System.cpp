@@ -6,8 +6,8 @@ int main()
 {
     // Store the student's name and VU Student ID.
     const string studentName = "Samina Zahoor";
-    const string studentID = "BC260218531";
-    const long long idNumber = 260218531;
+    const string studentID = "BCXXXXXXXXX";
+    const long long idNumber = 123456789;
 
     // Display student information before the billing details.
     cout << "Student Name: " << studentName << endl;
