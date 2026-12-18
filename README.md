@@ -18,7 +18,15 @@ My C++ programming practice and learning journey for CS201 ⚘ 💫 💻
 - Pointers
 - Header Files
 - Arrays
+- Rand Operator
+- C-Strings
+- File Handling
+- Projects
 - Problem-Solving & Practice Programs
+
+## 🎓 Certificates
+
+- [C++ Essentials 1](Certificates/C++_Essentials1_Course_Certificate/README.md) — Cisco Networking Academy through Virtual University Campus, Islamabad (completed November 13, 2026)
 
 ## 🎯 Purpose
 
@@ -32,7 +40,7 @@ I am learning programming step by step through regular practice and problem-solv
 
 ## 👩‍💻 About
 
-**Course:** CS201 – Programming  
+**Course:** CS201 – Introduction to Programming  
 **Degree:** BSCS  
 **Language:** C++
 
