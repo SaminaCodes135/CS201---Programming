@@ -1,6 +1,6 @@
 # CS201 — Real-World C++ Pointer Projects
 
-A collection of six practical C++ programs developed to strengthen pointer fundamentals through real-world-inspired applications.
+A collection of seven practical C++ programs developed to strengthen pointer fundamentals through real-world-inspired applications.
 
 These projects apply the concepts studied in Lecture 15, including pointer arithmetic, array traversal, dereferencing, pointer comparisons, and C-style string manipulation.
 
@@ -142,6 +142,10 @@ All data used in these programs is illustrative. The applications are designed f
 ## 🚀 Project Goal
 
 To develop a strong understanding of C++ pointers by applying them to practical problems, writing clear code, and learning how individual pointer operations contribute to a complete program.
+
+07. Smart Greenhouse Monitoring System
+A greenhouse report for four zones with temperature and soil-moisture analysis, plus a learning mode covering pointer-to-array access, double dereferencing, custom string functions, custom atoi/atof conversions, command-line arguments, and a dynamic 2D array.
+**Source:** `Project7_Smart_Greenhouse_Monitoring_System/Smart_Greenhouse_Monitoring_System.cpp`
 
 ---
 
