@@ -24,6 +24,13 @@ int main()
 
     } while (value != -1 && count < arraySize);
 
+    cout << "Numbers entered:";
+    for (int i = 0; i < count; i++)
+    {
+        cout << " " << numbers[i];
+    }
+    cout << endl;
+
     cout << "Total numbers entered: " << count << endl;
 
     return 0;

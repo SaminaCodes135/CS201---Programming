@@ -80,6 +80,7 @@ void demonstratePointerConcepts(int baggageWeights[],
                                 int numberOfBags)
 {
     cout << "\n--- Pointer Learning Lab ---\n";
+    cout << "Number of bags: " << numberOfBags << "\n";
 
     int* baggageWeightPointer = baggageWeights;
 

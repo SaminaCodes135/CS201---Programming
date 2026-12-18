@@ -67,6 +67,7 @@ void demonstratePointerConcepts(double energyUsage[],
                                 int numberOfAppliances)
 {
     cout << "\n--- Pointer Learning Lab ---\n";
+    cout << "Number of appliances: " << numberOfAppliances << "\n";
 
     double* energyReadingPointer = energyUsage;
 
