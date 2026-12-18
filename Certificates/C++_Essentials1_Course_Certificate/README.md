@@ -1,5 +1,7 @@
 # C++ Essentials 1 🎓
 
+![C++ Essentials 1 Verified Badge](IMG-20261218-WA8974.jpg)
+
 ## 📜 Certification Overview
 
 Successfully completed C++ Essentials 1, a foundational programming course offered by Cisco Networking Academy through Virtual University Campus, Islamabad.
