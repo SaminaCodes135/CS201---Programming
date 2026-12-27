@@ -1,6 +1,6 @@
 # C++ Essentials 1 🎓
 
-![C++ Essentials 1 Verified Badge](IMG-20261218-WA8974.jpg)
+![C++ Essentials 1 Verified Badge](Cpp-essentials-1-badge.jpg)
 
 ## 📜 Certification Overview
 
