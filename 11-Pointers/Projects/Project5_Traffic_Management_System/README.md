@@ -24,14 +24,14 @@ Part of the CS201 Pointer Projects collection.
 ## ▶️ How to Run
 
 ```bash
-g++ -std=c++17 Smart_Traffic_Management_system.cpp -o smart_traffic_management_system
+g++ -std=c++17 Smart_Traffic_Management_System.cpp -o smart_traffic_management_system
 ./traffic normal
 ./traffic learning
 ```
 
 ## 📄 Source Code
 
-[Smart_Traffic_Management_system.cpp](Smart_Traffic_Management_system.cpp)
+[Smart_Traffic_Management_System.cpp](Smart_Traffic_Management_System.cpp)
 
 ---
 
