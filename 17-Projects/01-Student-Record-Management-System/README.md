@@ -106,7 +106,9 @@ g++ -std=c++17 StudentRecordManagementSystem.cpp -o student-record
     ├── main-menu.png
     ├── add-student.png
     ├── student-records.png
-    └── sorting.png
+    ├── sorting.png
+    ├── update-student.png
+    └── student-record-screenshot.png
 ```
 
 ## 🖥️ Screenshots
@@ -126,6 +128,14 @@ g++ -std=c++17 StudentRecordManagementSystem.cpp -o student-record
 ### Sorting Records
 
 ![Sorting Records](screenshots/sorting.png)
+
+### Updating a Student
+
+![Update Student](screenshots/update-student.png)
+
+### Student Details
+
+![Student Details](screenshots/student-record-screenshot.png)
 
 ## 🎯 Learning Objectives
 
